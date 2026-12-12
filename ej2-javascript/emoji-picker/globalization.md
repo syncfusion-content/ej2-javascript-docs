@@ -1,0 +1,92 @@
+---
+layout: post
+title: Globalization in ##Platform_Name## Emoji Picker | Syncfusion
+description: Learn how to localize the texts of the Syncfusion ##Platform_Name## Emoji Picker and render it in a right-to-left layout.
+platform: ej2-javascript
+control: Emoji Picker
+publishingplatform: ##Platform_Name##
+documentation: ug
+domainurl: ##DomainURL##
+---
+
+# Globalization in ##Platform_Name## Emoji Picker
+
+## Localization
+
+The texts of the Emoji Picker can be translated to any culture. Load the translated texts for the `emojipicker` module with the `L10n.load` method, and set the [`locale`](https://ej2.syncfusion.com/documentation/api/emoji-picker/#locale) property to the culture.
+
+The following table lists the texts of the Emoji Picker and their default values in English.
+
+| Locale key | Default text |
+|---|---|
+| `emojiPicker` | Emoji Picker |
+| `searchEmoji` | Search emoji |
+| `noResultsFound` | No results found |
+| `recentlyUsed` | Recently Used |
+| `searchResults` | Search results |
+| `resultsFound` | {0} results found |
+| `emojiCategories` | Emoji categories |
+| `escToClose` | Esc to close |
+| `other` | Other |
+
+{% if page.publishingplatform == "typescript" %}
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/emoji-picker/localization/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/emoji-picker/localization/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/emoji-picker/localization/index" %}
+
+{% elsif page.publishingplatform == "javascript" %}
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/emoji-picker/localization/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/emoji-picker/localization/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/emoji-picker/localization/index" %}
+
+{% endif %}
+
+> The names of the built-in categories and emojis are not localized. To show them in another language, provide your own items with translated `name`, `keywords`, and `groupBy` values.
+
+## Right-to-left
+
+To render the Emoji Picker from right to left, set the [`enableRtl`](https://ej2.syncfusion.com/documentation/api/emoji-picker/#enablertl) property to `true`. The <kbd>Left Arrow</kbd> and <kbd>Right Arrow</kbd> keys are also reversed in the palette.
+
+{% if page.publishingplatform == "typescript" %}
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/emoji-picker/rtl/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/emoji-picker/rtl/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/emoji-picker/rtl/index" %}
+
+{% elsif page.publishingplatform == "javascript" %}
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/emoji-picker/rtl/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/emoji-picker/rtl/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/emoji-picker/rtl/index" %}
+
+{% endif %}

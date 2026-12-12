@@ -34,8 +34,7 @@ Include the following CSS from `UNPKG` and JavaScript links in the `<head>` sect
  
 **Styles (CSS):**
 ```text
-https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme/styles/base/base.css
-https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme/styles/grid/grid.css
+https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme@35.2.12/styles/grid/index.css
 ```
  
 **Scripts (JavaScript):**
@@ -56,8 +55,7 @@ Copy and paste the following complete code into your `index.html` file:
   <head>
     <title>Syncfusion Grid - Quick Start</title>
     <!-- Styles -->
-    <link href="https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme/styles/base/base.css" rel="stylesheet" />
-    <link href="https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme/styles/grid/grid.css" rel="stylesheet" />
+    <link href="https://unpkg.com/@syncfusion/ej2-bootstrap5.3-theme@35.2.12/styles/grid/index.css" rel="stylesheet" />
    
     <!-- Scripts -->
     <script src="https://cdn.syncfusion.com/ej2/34.2.2/ej2-base/dist/global/ej2-base.min.js"></script>

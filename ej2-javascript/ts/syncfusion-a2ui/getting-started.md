@@ -189,7 +189,7 @@ Open the generated local URL (typically `http://localhost:5173/`) in the browser
 
 The application displays a Syncfusion EJ2 `DataGrid` with the two employee rows, paging, and sorting enabled, rendered entirely from the static A2UI v0.9 message list above.
 
-![A2UI employee DataGrid rendered in the TypeScript application](../../appearance/images/a2ui-getting-started.png)
+![A2UI employee DataGrid rendered in the TypeScript application](images/a2ui-getting-started.png)
 
 ## Verify the application
 

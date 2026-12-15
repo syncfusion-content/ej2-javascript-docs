@@ -44,7 +44,7 @@ Before diving into the end-to-end workflow, here are the terms used throughout t
 
 ## How it works
 
-![A2UI message processing workflow](../../appearance/images/a2ui-flowchart.png)
+![A2UI message processing workflow](images/a2ui-flowchart.png)
 
 *Figure: End-to-end A2UI message processing workflow.*
 

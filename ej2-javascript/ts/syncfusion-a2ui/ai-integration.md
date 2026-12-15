@@ -40,7 +40,7 @@ The [Syncfusion A2UI for TypeScript package](https://www.npmjs.com/package/@sync
 
 ## How it works
 
-![A2UI message processing workflow](../../appearance/images/a2ui-flowchart.png)
+![A2UI message processing workflow](images/a2ui-flowchart.png)
 
 *Figure: End-to-end A2UI message processing workflow.*
 
@@ -247,7 +247,7 @@ Open the generated local URL (typically `http://localhost:5173/`) in the browser
 
 Type a query such as "Show me last quarter's sales by region" and press **Send**. The agent's response renders as a working Syncfusion surface inside the page; any interaction you perform in that surface (clicks, sorts, row selections) is sent back to the agent in real time.
 
-![A2UI assistant rendering Syncfusion components from an agent response](../../appearance/images/a2ui-ai-integration.png)
+![A2UI assistant rendering Syncfusion components from an agent response](images/a2ui-ai-integration.png)
 
 ## Verify the integration
 

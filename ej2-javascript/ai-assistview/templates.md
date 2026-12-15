@@ -46,7 +46,7 @@ You can use the [bannerTemplate](../api/ai-assistview#bannertemplate) property t
 
 ## Prompt item template
 
-You can use the [promptItemTemplate](../api/ai-assistview#promptitemtemplate) property to customize the prompt items in the AI AssistView. The template context includes `prompt`, `toolbarItems` and `index` items.
+You can use the [promptItemTemplate](../api/ai-assistview#promptitemtemplate) property to customize the prompt items in the AI AssistView. The template context includes the `message` (the prompt message model) and the `prompt` text.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -77,7 +77,7 @@ You can use the [promptItemTemplate](../api/ai-assistview#promptitemtemplate) pr
 
 ## Response item template
 
-You can use the [responseItemTemplate](../api/ai-assistview#responseitemtemplate) property to customize response items within the AI AssistView. The template context includes the `prompt`, `response`, `index`, `toolbarItems` and `output` items.
+You can use the [responseItemTemplate](../api/ai-assistview#responseitemtemplate) property to customize response items within the AI AssistView. The template context includes the `message` (the response message model), the `response` text and the `running` flag, which is `true` while the response is still being generated.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -139,7 +139,7 @@ You can use the [responseAnimationTemplate](../api/ai-assistview#responseanimati
 
 ## Prompt suggestion item template
 
-You can use the [promptSuggestionItemTemplate](../api/ai-assistview#promptsuggestionitemtemplate) property to customize the prompt suggestion items in the AI AssistView. The template context includes the `index` and `promptSuggestion`.
+You can use the [promptSuggestionItemTemplate](../api/ai-assistview#promptsuggestionitemtemplate) property to customize the prompt suggestion items in the AI AssistView. The template context includes the `index` and `promptSuggestion`, which is the suggestion text (the `label` of an object item, or the string item).
 
 {% if page.publishingplatform == "typescript" %}
 

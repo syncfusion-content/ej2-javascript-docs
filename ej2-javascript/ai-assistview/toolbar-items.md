@@ -48,7 +48,7 @@ In the following example, AI AssistView component rendered with footer toolbar i
 
 ### Toolbar positioning
 
-You can use the [toolbarPosition](../api/ai-assistview/footerToolbarSettingsModel#toolbarposition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Inline`.
+You can use the [toolbarPosition](../api/ai-assistview/footerToolbarSettingsModel#toolbarposition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Bottom`.
 
 By settings toolbarPosition as `Bottom`, footer items will be rendered at the bottom with a dedicated footer area.
 
@@ -398,46 +398,6 @@ In the following example, toolbar item type is set with `Right`.
 {% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/align" %}
 {% endif %}
 
-#### Enabling tab key navigation in toolbar
-
-You can use the `tabIndex` property of a Toolbar item to enable tab key navigation for the item. By default, the user can switch between items using the arrow keys, but the `tabIndex` property allows you to switch between items using the `Tab` and `Shift+Tab` keys as well.
-
-To use the `tabIndex` property, set it for each Toolbar item which you want to enable tab key navigation. The `tabIndex` property should be set to a positive integer value. A value of `0` or a negative value will disable tab key navigation for the item.
-
-For example, to enable tab key navigation for two Toolbar items you can use the following code:
-
-```ts
-import { AIAssistView } from "@syncfusion/ej2-interactive-chat";
-
- let defaultAIAssistView: AIAssistView = new AIAssistView({
-    toolbarSettings: {
-        items: [
-            { text: "Item 1", tabIndex: 1 },
-            { text: "Item 2", tabIndex: 2 }
-        ]
-    }
-});
-```
-
-With the above code, the user can switch between the two Toolbar items using the Tab and Shift+Tab keys, in addition to using the arrow keys. The items will be navigated in the order specified by the `tabIndex` values.
-
-If you set the `tabIndex` value to 0 for all Toolbar items, tab key navigation will be based on the element order rather than the `tabIndex` values. For example:
-
-```ts
-import { AIAssistView } from "@syncfusion/ej2-interactive-chat";
-
- let defaultAIAssistView: AIAssistView = new AIAssistView({
-    toolbarSettings: {
-        items: [
-            { text: "Item 1", tabIndex: 0 },
-            { text: "Item 2", tabIndex: 0 }
-        ]
-    }
-});
-```
-
-In this case, the user can switch between the two Toolbar items using the Tab and Shift+Tab keys, and the items will be navigated in the order in which they appear in the DOM.
-
 #### Setting template
 
 You can use the `template` property to add custom toolbar item in the AI AssistView.
@@ -712,6 +672,37 @@ In the following example, the `regeneratedResponses` property is used to pre-loa
 {% endtabs %}
 
 {% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/regenerate-preload" %}
+{% endif %}
+
+## Response feedback
+
+Set the `enableFeedback` property of the response toolbar to show like and dislike actions on each response. The [responseFeedback](../api/ai-assistview#responsefeedback) event fires when a user selects an action and returns the selected value in `payload.value` (`positive`, `negative`, or cleared), along with the `reasonLabels` and `comment` values.
+
+{% if page.publishingplatform == "typescript" %}
+
+{% tabs %}
+{% highlight ts tabtitle="index.ts" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.ts %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/ts/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-feedback" %}
+
+{% elsif page.publishingplatform == "javascript" %}
+
+{% tabs %}
+{% highlight js tabtitle="index.js" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.js %}
+{% endhighlight %}
+{% highlight html tabtitle="index.html" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/js/index.html %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-feedback" %}
 {% endif %}
 
 ## Adding custom toolbar items

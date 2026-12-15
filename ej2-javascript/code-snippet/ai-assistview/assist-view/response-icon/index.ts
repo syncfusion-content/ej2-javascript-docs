@@ -12,7 +12,7 @@ let promptsData = [
 
 // Initializes the AI Assist control
 let aiAssistView: AIAssistView = new AIAssistView({
-    responseIconCss: "e-icons e-bullet-4",
+    assistantIcon: "e-icons e-bullet-4",
     prompts: promptsData,
     promptRequest: (args: PromptRequestEventArgs) => {
         setTimeout(() => {

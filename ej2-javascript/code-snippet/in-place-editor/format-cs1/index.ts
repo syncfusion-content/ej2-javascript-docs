@@ -1,7 +1,9 @@
 
 
 
-import { InPlaceEditor } from '@syncfusion/ej2-inplace-editor';
+import { InPlaceEditor, DatePicker } from '@syncfusion/ej2-inplace-editor';
+
+InPlaceEditor.Inject(DatePicker);
 
 let editObj: InPlaceEditor = new InPlaceEditor({
     type: 'Date',

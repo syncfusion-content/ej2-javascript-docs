@@ -9,41 +9,36 @@ documentation: ug
 domainurl: ##DomainURL##
 ---
 
-# Deployment
+# Deployment of Syncfusion JavaScript controls
 
 ## CDN
 
-The CDN links are published individually for all the scripts and style sheets of Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript UI controls. The below files are hosted in the CDN links for each Syncfusion<sup style="font-size:70%">&reg;</sup> npm packages.
+The CDN links are published individually for all the scripts of Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript UI controls. The below files are hosted in the CDN links for each Syncfusion<sup style="font-size:70%">&reg;</sup> npm packages.
 
 1. UMD (Universal Module Definition) Files
 2. Global (ES5) Files
-3. CSS Files
 
-The latest minified versions of UMD (Universal Module Definition), Global (ES5) and CSS files for each npm package are available in the below CDN format.
+The latest minified versions of UMD (Universal Module Definition) and Global (ES5) files for each npm package are available in the below CDN format.
 
 > The un-versioned CDN links, which always maintain the latest version scripts are deprecated from 2022 Vol1 - 20.1 version. These links are available with `19.4` version scripts to avoid breaking in sites and apps that use un-versioned links.
 
 * **`https://cdn.syncfusion.com/ej2/34.2.2/{PACKAGE-NAME}/dist/{PACKAGE-NAME}.umd.min.js`**
 * **`https://cdn.syncfusion.com/ej2/34.2.2/{PACKAGE-NAME}/dist/global/{PACKAGE-NAME}.min.js`**
-* **`https://cdn.syncfusion.com/ej2/34.2.2/{PACKAGE-NAME}/styles/{THEME-NAME}.css`**
 
 For example,
 
 * [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/ej2-grids.umd.min.js](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/ej2-grids.umd.min.js)
 * [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/global/ej2-grids.min.js](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/global/ej2-grids.min.js)
-* [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/styles/fluent2.css](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/styles/fluent2.css)
 
 The Syncfusion<sup style="font-size:70%">&reg;</sup> npm package released version files are also available in the below CDN format.
 
 * **`https://cdn.syncfusion.com/ej2/34.2.2/{VERSION}/{PACKAGE-NAME}/dist/{PACKAGE-NAME}.umd.min.js`**
 * **`https://cdn.syncfusion.com/ej2/34.2.2/{VERSION}/{PACKAGE-NAME}/dist/global/{PACKAGE-NAME}.min.js`**
-* **`https://cdn.syncfusion.com/ej2/34.2.2/{VERSION}/{PACKAGE-NAME}/styles/{THEME-NAME}.css`**
 
 For example
 
 * [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/ej2-grids.umd.min.js](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/ej2-grids.umd.min.js)
 * [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/global/ej2-grids.min.js](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/dist/global/ej2-grids.min.js)
-* [https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/styles/fluent2.css](https://cdn.syncfusion.com/ej2/34.2.2/ej2-grids/styles/fluent2.css)
 
 W> The un-versioned CDN links which always maintains latest version scripts are deprecated from 2022 Vol1 - 20.1 version. These links are available with 19.4 version scripts to avoid breaking in sites and apps that uses un-versioned links.
 
@@ -61,7 +56,6 @@ The Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript controls are pub
 |    `dist/<package-name>.umd.min.js`   `dist/<package-name>.umd.min.js.map`              |        For applications using AMD or Common JS based module loader can utilize these files. This file can be used to load in [`System.js`](https://github.com/systemjs/systemjs) or [`RequireJS`](https://requirejs.org/).                                                                                                                                                                                           |
 |    `dist/global/<package-name>.min.js`   `dist/global/<package-name>.min.js.map`        |    The global folder contains the ES5 script files for creating and manipulating Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript controls using a global variable name `window.ej`. All Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript controls are available within the `window.ej` variable. This file can be used directly in the script tag without using any module loaders.    |
 |    `src/`                                                                   |    This folder contains the script files in ES6 format.                                                                                                                                                         |
-|    `styles/<theme name>.css`   `styles/<theme name>.scss`                     |    This folder contains the CSS and SCSS files of the   package.                                                                                                                                                                                                                             ||
 
 ## Bundling and tree shaking
 

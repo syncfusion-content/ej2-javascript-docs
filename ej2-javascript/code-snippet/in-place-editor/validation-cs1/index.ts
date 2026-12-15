@@ -1,6 +1,8 @@
 
 
-import { InPlaceEditor, ValidateEventArgs } from '@syncfusion/ej2-inplace-editor';
+import { InPlaceEditor, DatePicker, ValidateEventArgs } from '@syncfusion/ej2-inplace-editor';
+
+InPlaceEditor.Inject(DatePicker);
 
 let textObj: InPlaceEditor = new InPlaceEditor({
     mode: 'Inline',

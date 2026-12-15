@@ -87,7 +87,7 @@ aiAssistView.appendTo('#aiAssistView');
 
 ### Setting iconCss
 
-You can customize the view icons by using the [iconCss](../api/ai-assistview/assistViewModel#iconcss) property. By default the `e-assistview-icon` class is added as built-in header icon for the AI AssistView.
+You can customize the view icons by using the [iconCss](../api/ai-assistview/assistViewModel#iconcss) property. When `iconCss` is empty, a default grid icon is shown for the view in the header.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -182,7 +182,7 @@ You can use the [viewTemplate](../api/ai-assistview/assistViewModel#viewtemplate
 
 ## Setting active view
 
-You can use the [activeView](../api/ai-assistview#activeview) property to set the active view in the AI AssistView. By default, the value is `0`.
+You can use the [activeView](../api/ai-assistview#activeview) property to set the active view in the AI AssistView. By default, `activeView` is `0`, which is the conversation (the chat view).
 
 {% if page.publishingplatform == "typescript" %}
 

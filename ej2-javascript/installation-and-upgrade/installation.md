@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Installation in ##Platform_Name## Installation and upgrade control | Syncfusion
+title: Installation of Syncfusion ##Platform_Name## controls
 description: Learn here all about Installation in Syncfusion ##Platform_Name## Installation and upgrade control of Syncfusion Essential JS 2 and more.
 platform: ej2-javascript
 control: Installation
@@ -9,7 +9,7 @@ documentation: ug
 domainurl: ##DomainURL##
 ---
 
-# Installation of Syncfusion<sup style="font-size:70%">&reg;</sup> JavaScript controls
+# Installation of Syncfusion® JavaScript controls
 
 This guide explains how to install Syncfusion<sup style="font-size:70%">&reg;</sup> Essential<sup style="font-size:70%">&reg;</sup> JS 2 JavaScript UI components into an existing project using either the **npm CLI** or the **`package.json`** file.
 
@@ -59,7 +59,7 @@ After installing the package, you typically need to:
 1. Import the required CSS for the theme. For example:
 
     ```css
-    @import "@syncfusion/ej2-grids/styles/material.css";
+    @import "@syncfusion/ej2-material-theme/styles/grid/index.css";
     ```
 
 2. Reference the required script and CSS files in your HTML. For example:

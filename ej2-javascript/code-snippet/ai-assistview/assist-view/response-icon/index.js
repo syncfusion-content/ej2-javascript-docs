@@ -9,7 +9,7 @@ var promptsData = [
 
 // Initializes the AI Assist control
 var aiAssistView = new ej.interactivechat.AIAssistView({
-    responseIconCss: "e-icons e-bullet-4",
+    assistantIcon: "e-icons e-bullet-4",
     prompts: promptsData,
     promptRequest: function (args) {
         setTimeout(function () {

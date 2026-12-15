@@ -56,7 +56,7 @@ Add the `dashboardlayout` element and initiate the **Essential<sup style="font-s
         
 {% previewsample "page.domainurl/code-snippet/dashboard-layout/es5-getting-started-cs1" %}
 
-### Setting the [`panels`](../api/dashboard-layout#panels) property using script
+#### Setting the [`panels`](../api/dashboard-layout#panels) property using script
 
 You can render the Dashboard Layout control by using the [`panels`](../api/dashboard-layout#panels) property through script. Add the HTML div element for Dashboard Layout into your `index.html` file.
 

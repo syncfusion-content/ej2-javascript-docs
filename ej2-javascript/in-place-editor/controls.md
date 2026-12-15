@@ -18,11 +18,13 @@ The following table explains Injectable components module name and built-in comp
 | **Injectable Components** | **Built in Components** |
 |-----------------------|---------------------|
 | [AutoComplete](../auto-complete)  (`AutoComplete`)        | [TextBox](../textbox)  (`Text`)             |
-| [ComboBox](../combo-box)  (`ComboBox`)              | [DatePicker](../datepicker)  (`Date`)        |
-| [MultiSelect](../multi-select)   (`MultiSelect`)        | [DateTimePicker](../datetimepicker)   (`DateTime`)     |
-| [TimePicker](../timepicker)   (`Time`)         | [DropDownList](../drop-down-list)  (`DropDownList`)      |
-| [DateRangePicker](../daterangepicker)   (`DateRange`)       | [MaskedTextBox](../maskedtextbox)   (`Mask`)      |
-| [Slider](../range-slider)   (`Slider`)             | [NumericTextBox](../numerictextbox)   (`Numeric`)    |
+| [ComboBox](../combo-box)  (`ComboBox`)              | [DropDownList](../drop-down-list)  (`DropDownList`)      |
+| [DatePicker](../datepicker)  (`Date`)        | [MaskedTextBox](../maskedtextbox)   (`Mask`)      |
+| [DateTimePicker](../datetimepicker)   (`DateTime`)     | [NumericTextBox](../numerictextbox)   (`Numeric`)    |
+| [MultiSelect](../multi-select)   (`MultiSelect`)        |                     |
+| [TimePicker](../timepicker)   (`Time`)         |                     |
+| [DateRangePicker](../daterangepicker)   (`DateRange`)       |                     |
+| [Slider](../range-slider)   (`Slider`)             |                     |
 | [Rte](../rich-text-editor)     (`RTE`)              |                     |
 | [ColorPicker](../color-picker)    (`Color`)       |                     |
 
@@ -59,7 +61,7 @@ In the following sample, built-in and injectable based In-place Editor controls 
 
 Control properties and events can be customized using the In-place Editor [model](../api/inplace-editor/index-default#model) property.
 
-In the following code, the [type](../api/inplace-editor/inputType) defined as the `Date` and `DatePicker` properties are configured through [model](../api/inplace-editor/index-default#model) property to customize the [DatePicker](../api/datepicker) control at In-place Editor.
+In the following code, the `DatePicker` module is injected, the [type](../api/inplace-editor/inputType) defined as the `Date` and `DatePicker` properties are configured through [model](../api/inplace-editor/index-default#model) property to customize the [DatePicker](../api/datepicker) control at In-place Editor.
 
 ```ts
     model: {
@@ -72,7 +74,10 @@ In the following code, the [type](../api/inplace-editor/inputType) defined as th
 
 ```ts
 
-import { InPlaceEditor } from '@syncfusion/ej2-inplace-editor';
+import { InPlaceEditor, DatePicker } from '@syncfusion/ej2-inplace-editor';
+
+InPlaceEditor.Inject(DatePicker);
+
 let editObj: InPlaceEditor = new InPlaceEditor({
     type: 'Date',
     value: new Date('04/12/2018'),

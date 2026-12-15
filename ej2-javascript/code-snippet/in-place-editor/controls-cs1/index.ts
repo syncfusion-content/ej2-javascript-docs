@@ -1,10 +1,10 @@
 
 
 
-import { InPlaceEditor, AutoComplete, ColorPicker, ComboBox } from '@syncfusion/ej2-inplace-editor';
+import { InPlaceEditor, AutoComplete, ColorPicker, ComboBox, DatePicker, DateTimePicker } from '@syncfusion/ej2-inplace-editor';
 import { DateRangePicker, MultiSelect, Rte, Slider, TimePicker } from '@syncfusion/ej2-inplace-editor';
 
-InPlaceEditor.Inject(AutoComplete, ColorPicker, ComboBox, DateRangePicker, MultiSelect, Rte, Slider, TimePicker);
+InPlaceEditor.Inject(AutoComplete, ColorPicker, ComboBox, DatePicker, DateTimePicker, DateRangePicker, MultiSelect, Rte, Slider, TimePicker);
 
 let frameWorkList: string[] = ['Android', 'JavaScript', 'jQuery', 'TypeScript', 'Angular', 'React', 'Vue', 'Ionic'];
 

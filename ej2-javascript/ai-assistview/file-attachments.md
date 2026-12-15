@@ -15,7 +15,7 @@ The `Attachment` support in AI AssistView specifies user to include file attachm
 
 ## Enable attachment
 
-You can enable the attachment by using the [enableAttachments](https://ej2.syncfusion.com/react/documentation/api/ai-assistview#enableattachments) property. By default, the value is `false`.
+You can enable the attachment by using the [enableAttachments](https://ej2.syncfusion.com/javascript/documentation/api/ai-assistview#enableattachments) property. By default, it is enabled.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -24,7 +24,7 @@ You can enable the attachment by using the [enableAttachments](https://ej2.syncf
 {% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/enable-attachment/ts/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -37,7 +37,7 @@ You can enable the attachment by using the [enableAttachments](https://ej2.syncf
 {% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/enable-attachment/js/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -59,7 +59,7 @@ Set the [saveUrl](../api/ai-assistview/attachmentSettings#saveurl) and [removeUr
 {% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/save-remove-url/ts/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -72,7 +72,7 @@ Set the [saveUrl](../api/ai-assistview/attachmentSettings#saveurl) and [removeUr
 {% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/save-remove-url/js/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -90,7 +90,7 @@ Use the [allowedFileTypes](../api/ai-assistview/attachmentSettings#allowedfilety
 {% include code-snippet/ai-assistview/file-attachments/file-type/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-type/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-type/ts/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -103,7 +103,7 @@ Use the [allowedFileTypes](../api/ai-assistview/attachmentSettings#allowedfilety
 {% include code-snippet/ai-assistview/file-attachments/file-type/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-type/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-type/js/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -112,7 +112,7 @@ Use the [allowedFileTypes](../api/ai-assistview/attachmentSettings#allowedfilety
 
 ### Setting file size
 
-Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize) property to define the maximum file size allowed for uploads. Specify the size in bytes. The default value is `2000000` bytes (2 MB). Files exceeding this limit will not be uploaded.
+Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize) property to define the maximum file size allowed for uploads. Specify the size in bytes. The default value is `20971520` bytes (20 MB). Files exceeding this limit will not be uploaded.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -121,7 +121,7 @@ Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize)
 {% include code-snippet/ai-assistview/file-attachments/file-size/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-size/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-size/ts/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -134,7 +134,7 @@ Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize)
 {% include code-snippet/ai-assistview/file-attachments/file-size/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-size/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-size/js/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -143,7 +143,7 @@ Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize)
 
 ### Setting maximum count
 
-Restrict how many files can be attached at once using [maximumCount](../api/ai-assistview/attachmentSettings#maximumcount) property. The default value is `10`. If users select more than the allowed count, the maximum count reached error will be displayed.
+Restrict how many files can be attached at once using [maximumCount](../api/ai-assistview/attachmentSettings#maximumcount) property. The default value is `5`. If users select more than the allowed count, the maximum count reached error will be displayed.
 
 {% if page.publishingplatform == "typescript" %}
 
@@ -152,7 +152,7 @@ Restrict how many files can be attached at once using [maximumCount](../api/ai-a
 {% include code-snippet/ai-assistview/file-attachments/maximum-count/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/maximum-count/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/maximum-count/ts/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -165,7 +165,7 @@ Restrict how many files can be attached at once using [maximumCount](../api/ai-a
 {% include code-snippet/ai-assistview/file-attachments/maximum-count/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/maximum-count/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/maximum-count/js/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

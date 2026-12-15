@@ -161,8 +161,9 @@ public async Task<IActionResult> Save(IFormFile UploadFiles)
     return Ok();
 }
 ```
+## Saving and returning responses
 
-### Server-side configuration for saving and returning responses
+### Server-side configuration
 
 The following examples demonstrate separate server-side actions for saving files on the server and returning responses in JSON, String, and File formats. These are mutually exclusive alternatives—choose the one that matches your response format.
 
@@ -234,7 +235,7 @@ public IActionResult Save()
 
 ```
 
-### Client-side configuration for saving and returning responses
+### Client-side configuration
 
 The following example demonstrates the client-side action for saving files on the server and returning responses in JSON, String, and File formats.
 

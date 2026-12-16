@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Field Components Panel in ##Platform_Name## Form Builder control | Syncfusion
+title: Field Components Panel in ##Platform_Name## Form Builder | Syncfusion
 description: Learn how to use the Field Components Panel in the ##Platform_Name## Form Builder control to create a form using the drag-and-drop interface.
 platform: ej2-javascript
 control: Field Components Panel
@@ -63,6 +63,8 @@ The Advanced category contains more specialized input components.
 | Color Picker | `colorPicker` | Hidden |
 | Rich Text Editor | `richTextEditor` | Hidden |
 | Data Grid | `dataGrid` | Hidden |
+| Dynamic Panel | `dynamicPanel` | Visible |
+| Matrix | `matrix` | Hidden |
 
 ### Layout
 

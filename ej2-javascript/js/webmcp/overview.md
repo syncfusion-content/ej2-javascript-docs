@@ -1,221 +1,69 @@
 ---
 layout: post
-title: WebMCP tool integration for JavaScript (ES5) controls | Syncfusion
-description: Learn how to integrate WebMCP with Syncfusion JavaScript (ES5) controls to enable AI interaction, configure tools, manage access, and monitor execution.
-control: WebMCP
+title: JavaScript WebMCP Overview and Features | Syncfusion
+description: WebMCP lets AI assistants in the browser work with Syncfusion JavaScript (ES5) controls through natural-language prompts, safely and under your control.
 platform: ej2-javascript
+control: WebMCP
+publishingplatform: javascript
 documentation: ug
 domainurl: ##DomainURL##
 ---
- 
-# WebMCP Tools Integration for Syncfusion® JavaScript (ES5) Controls
- 
-WebMCP enables AI agents to discover and interact with Syncfusion® JavaScript (ES5) controls through a standardized tool interface. By enabling WebMCP, AI-powered applications can securely discover control capabilities, read data, perform actions, and automate workflows through a standardized interface.
 
-This section demonstrates how to integrate WebMCP with the Syncfusion® JavaScript (ES5) Spreadsheet control. The same approach can be used with other supported controls such as Grid, Scheduler, Chart, and more.
- 
-## WebMCP Overview
- 
-WebMCP allows AI assistants running in the browser to interact directly with Syncfusion® controls through natural language prompts.
- 
-Instead of relying on DOM inspection or simulating user interactions, AI assistants can interact directly with control APIs through WebMCP tools. This approach provides more reliable and accurate results.
- 
-Once connected, an AI assistant can perform tasks such as:
- 
-- Sort or filter Grid data.
-- Update Spreadsheet cells.
-- Create Scheduler events.
-- Perform control-specific actions through natural language prompts.
- 
-> WebMCP is currently an experimental browser capability and requires a Chromium-based browser with WebMCP support enabled. Availability and required browser flags may change as the specification evolves.
- 
-## Prerequisites
- 
-- Syncfusion® JavaScript (ES5) controls
-- Chromium-based Browser (like Chrome, Edge, or Brave)
-- [Node.js 24+](https://nodejs.org/en) (LTS recommended).
-- WebMCP browser extension installed
-- AI API key configured in the extension
- 
-## WebMCP setup
- 
-Before you can use WebMCP locally, enable the feature flag and install the browser extension:
- 
-1. Enable `WebMCP for testing` flag via `chrome://flags/`. Click **"Relaunch"** to restart Chrome.
- 
-2. Search for **"WebMCP - Model Context Tool Inspector"** in [Chrome Web Store](https://chromewebstore.google.com/detail/webmcp-model-context-tool/gbpdfapgefenggkahomfgkhfehlcenpd). Click **"Add to Chrome"**.
- 
-3. Visit [Google AI Studio](https://aistudio.google.com/app/apikey) to create or copy an API key. Open the WebMCP extension → paste your API key.
- 
-The WebMCP extension is now configured and ready to interact with WebMCP-enabled Syncfusion® controls.
+# WebMCP Overview in JavaScript
 
-## Integrating WebMCP tools
+WebMCP enables an AI assistant running in the browser work with Syncfusion® JavaScript (ES5) controls through natural-language prompts.
 
-Follow these steps to integrate WebMCP support into Syncfusion® JavaScript (ES5) controls. The following example uses the Spreadsheet control.
+Instead of reading the page's HTML or simulating clicks, the AI assistant calls the control's own API through built-in **tools**. A tool is one action the control exposes, such as "sort by a column" or "update a cell". This makes the results reliable and accurate.
 
-### Step 1: Create an application
+Once connected, a user can ask an AI assistant to:
 
-Create an application and integrate the Syncfusion® JavaScript (ES5) Spreadsheet control by following the [Getting Started with JavaScript (ES5) Spreadsheet](https://help.syncfusion.com/document-processing/excel/spreadsheet/javascript-es5/getting-started) guide. After completing the setup, follow the steps below to enable WebMCP integration.
+* Sort, filter, group or page a Data Grid.
+* Answer questions about the data, such as "Which orders ship to London?".
+* Update, add or delete records, after the user approves.
+* Book an event in the Scheduler, or move a card in the Kanban.
+* Search a PDF document, or export data to Excel.
 
-### Step 2: Enable WebMCP support
+> WebMCP is an experimental browser feature. It needs a Chromium-based browser, such as Chrome or Edge, with WebMCP turned on. Availability and the required browser settings may change as the standard evolves.
 
-Import the WebMCP module and inject it into the control to make WebMCP functionality available.
+## How it works
 
-```html
-<!DOCTYPE html>
-<html lang="en">
+1. You add the WebMCP script to the page and register a control, such as the Data Grid.
+2. The control exposes its tools to the AI assistant in the browser.
+3. The user asks for something in natural language, such as "Show orders from London".
+4. The AI assistant picks a tool, and WebMCP checks that the user is allowed to use it.
+5. The control does the work through its own API, as if the user had done it.
 
-<head>
-    <title>Essential JS 2</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
-</head>
+## Security and control
 
-<body>
-    <div>
-        <div id="spreadsheet"></div>
-    </div>
-<script>
-ej.spreadsheet.Spreadsheet.Inject(ej.spreadsheet.WebMcpSpreadsheet);
+You decide what an AI assistant can do on your page. No action is permitted until you allow it.
 
-var spreadsheet = new ej.spreadsheet.Spreadsheet({
-    openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
-    saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save'
-});
+* **Who can do what:** give each user role a list of allowed actions. See [Roles and permissions](./roles-and-permissions).
+* **Ask before changes:** show the user what will change and allow them to approve or cancel. See [Approvals](./approvals).
+* **Keep data private:** hide or mask columns such as email addresses. See [Protect data fields](./protect-data-fields).
+* **Fewer tools:** expose only the tools your app needs, or make a control read-only. See [Turn tools on or off](./turn-tools-on-or-off).
 
-spreadsheet.appendTo('#spreadsheet');
-</script>
-</body>
-</html>
-```
+## Supported controls
 
-### Step 3: Register control tools
+WebMCP supports 25 Syncfusion® JavaScript (ES5) controls.
 
-Set the `enableWebMcp` property to `true` to register the control's available tools with the WebMCP runtime.
+* **Data:** [Data Grid](./controls/data-grid), [Tree Grid](./controls/tree-grid), [Gantt Chart](./controls/gantt-chart), [Scheduler](./controls/scheduler), [Kanban](./controls/kanban), [Pivot Table](./controls/pivot-table), [Spreadsheet](./controls/spreadsheet), [Query Builder](./controls/query-builder), [File Manager](./controls/file-manager)
+* **Forms:** [Form Builder](./controls/form-builder), [Form Renderer](./controls/form-renderer)
+* **Documents and editors:** [DOCX Editor](./controls/docx-editor), [PDF Viewer](./controls/pdf-viewer), [Rich Text Editor](./controls/rich-text-editor), [Block Editor](./controls/block-editor)
+* **Charts, maps and diagrams:** [Chart](./controls/chart), [Accumulation Chart](./controls/accumulation-chart), [Stock Chart](./controls/stock-chart), [Range Selector](./controls/range-selector), [Sankey Chart](./controls/sankey-chart), [Maps](./controls/maps), [Diagram](./controls/diagram)
+* **Layout and inputs:** [Ribbon](./controls/ribbon), [Dialog](./controls/dialog), [Switch](./controls/switch)
 
-When `enableWebMcp` is enabled, supported control tools are automatically registered with the WebMCP runtime and become discoverable by authorized WebMCP clients.
+## Key terms
 
-For example, a Spreadsheet control may expose tools such as:
-
-- getCellData
-- editCell
-- addSheet
-
-An AI assistant can discover these tools and invoke them based on user prompts.
-
-```html
-<script>
-ej.spreadsheet.Spreadsheet.Inject(ej.spreadsheet.WebMcpSpreadsheet);
-
-var spreadsheet = new ej.spreadsheet.Spreadsheet({
-    enableWebMcp: true,
-    webMcpSettings: {
-        name: 'sales',
-        tools: ['getCellData', 'editCell', 'addSheet'],
-        exposeTo: ['https://www.syncfusion.com/']
-    },
-    openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
-    saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save'
-});
-
-spreadsheet.appendTo('#spreadsheet');
-</script>
-```
-
-### Step 4: Customize tool registration
-
-Use the `webMcpSettings` property to customize how WebMCP tools are exposed to AI agents. The available settings are listed below.
-
-| Property | Description |
-|-----------|-------------|
-| `name` | Prefix applied to registered tool names. If name: `sales` is specified, a tool such as `getCellData` may be registered as `sales_getCellData`, allowing multiple control instances to coexist without tool name conflicts. |
-| `tools` | List of tool names to expose. Any supported tools not included in this list will not be registered. |
-| `exposeTo` | List of trusted domains that are allowed to interact with the control through WebMCP. |
-
-```html
-<script>
-ej.spreadsheet.Spreadsheet.Inject(ej.spreadsheet.WebMcpSpreadsheet);
-
-var spreadsheet = new ej.spreadsheet.Spreadsheet({
-    enableWebMcp: true,
-    webMcpSettings: {
-        name: 'sales',
-        tools: ['getCellData', 'editCell', 'addSheet'],
-        exposeTo: ['https://www.syncfusion.com/']
-    },
-    openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
-    saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save'
-});
-
-spreadsheet.appendTo('#spreadsheet');
-</script>
-```
-
-> Use the `exposeTo` property to restrict WebMCP access to trusted domains. This helps prevent unauthorized WebMCP clients from interacting with your control tools.
-
-### Step 5: Monitor and control tool execution
-
-The `beforeWebMcpToolExecute` event is triggered before a tool is executed. This event allows you to:
-
-- Audit tool usage.
-- Validate incoming requests.
-- Cancel tool execution when necessary.
-- Apply custom business rules and security policies.
-
-> AI-generated requests should always be validated before executing write operations. Restrict access using `exposeTo` and perform additional authorization checks within `beforeWebMcpToolExecute` when modifying application data.
-
-```html
-<script>
-ej.spreadsheet.Spreadsheet.Inject(ej.spreadsheet.WebMcpSpreadsheet);
-
-var spreadsheet = new ej.spreadsheet.Spreadsheet({
-    enableWebMcp: true,
-    webMcpSettings: {
-        name: 'sales',
-        tools: ['getCellData', 'editCell', 'addSheet'],
-        exposeTo: ['https://www.syncfusion.com/']
-    },
-    beforeWebMcpToolExecute: function (args) {
-        // Example business rule
-        if (args.toolName.indexOf('editCell') !== -1) {
-            var hour = new Date().getHours();
-
-            if (hour < 9 || hour > 17) {
-                args.cancel = true;
-                console.log(
-                    'Cell editing is allowed only between 9:00 AM and 5:00 PM.'
-                );
-            }
-        }
-    },
-    openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
-    saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save'
-});
-
-spreadsheet.appendTo('#spreadsheet');
-</script>
-```
-
-## Best practices
-
-- Expose only the tools required by your application.
-- Use the `name` property when multiple control instances exist on the same page.
-- Configure `exposeTo` to limit access to trusted domains.
-- Monitor tool activity through the `beforeWebMcpToolExecute` event.
-- Apply application-specific validation before executing tool operations.
-
-## Explore the demo
-
-Explore the Syncfusion® JavaScript (ES5) Spreadsheet control with WebMCP integration through this [demo](https://demos.syncfusion.com/spreadsheet-editor-sdk/webmcp/index.html).
+| Term | Meaning |
+|---|---|
+| AI assistant | An AI chat or agent that runs in the user's browser and can use the tools on the page. |
+| Tool | One action a control provides, such as `sortByColumn`. Each control has its own list of tools. |
+| Register | Connect one control to WebMCP with `ej.webmcp.WebMcp.register`, so that its tools are exposed. |
+| Permission | The right to use a group of tools, such as `grid.view.update` for sorting and filtering. You give permissions to roles. |
+| Approval | A check where the user confirms a change before the tool runs. |
 
 ## Next steps
 
-After successfully enabling WebMCP, you can:
-
-- Integrate WebMCP with other Syncfusion® JavaScript (ES5) controls such as Grid, Scheduler, Chart, and Rich Text Editor.
-- Build AI-powered workflows that interact directly with application data and UI elements.
-- Create secure and controlled tool execution pipelines using custom validation logic.
-
-## See also
-
-- [WebMCP Supported Syncfusion JavaScript (ES5) Controls](./controls)
+* [Getting started](./getting-started): add WebMCP to a Data Grid and test it in Chrome.
+* [Prompt examples](./prompt-examples): see what users can ask.
+* [Prepare for production](./getting-started#prepare-for-production): the checklist before you publish.

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Citation Viewer in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Citation Viewer primitive: sources, regions, metadata, navigation, events and methods for ##Platform_Name## applications.
+description: "Reference for the Citation Viewer primitive: sources, regions, metadata, navigation, events and methods for ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

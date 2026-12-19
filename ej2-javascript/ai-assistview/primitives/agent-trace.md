@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Trace in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Agent Trace primitive: spans, filters, selection, expansion and scrolling for inspecting agent runs in ##Platform_Name## applications.
+description: "Reference for the Agent Trace primitive: spans, filters, selection, expansion and scrolling for inspecting agent runs in ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

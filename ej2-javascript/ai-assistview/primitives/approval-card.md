@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Approval Card in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Approval Card primitive: preview, affected items, editable fields and decisions for approving agent actions in ##Platform_Name## applications.
+description: "Reference for the Approval Card primitive: preview, affected items, editable fields and decisions for approving agent actions in ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

@@ -46,7 +46,7 @@ The following example passes usage and timing with a response and shows them und
 {% include code-snippet/ai-assistview/telemetry/response-metrics/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/telemetry/response-metrics/ts/index.html %}
+{% include code-snippet/ai-assistview/telemetry/response-metrics/index.html %}
 {% endhighlight %}
 {% highlight ts tabtitle="index.css" %}
 {% include code-snippet/ai-assistview/telemetry/response-metrics/index.css %}
@@ -62,7 +62,7 @@ The following example passes usage and timing with a response and shows them und
 {% include code-snippet/ai-assistview/telemetry/response-metrics/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/telemetry/response-metrics/js/index.html %}
+{% include code-snippet/ai-assistview/telemetry/response-metrics/index.html %}
 {% endhighlight %}
 {% highlight ts tabtitle="index.css" %}
 {% include code-snippet/ai-assistview/telemetry/response-metrics/index.css %}

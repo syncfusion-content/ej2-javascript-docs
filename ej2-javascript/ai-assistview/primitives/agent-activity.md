@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Activity in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Agent Activity primitive: status, steps, progress and pause, resume, stop and retry controls for ##Platform_Name## applications.
+description: "Reference for the Agent Activity primitive: status, steps, progress and pause, resume, stop and retry controls for ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

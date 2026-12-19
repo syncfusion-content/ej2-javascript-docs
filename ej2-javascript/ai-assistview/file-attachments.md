@@ -24,7 +24,7 @@ You can enable the attachment by using the [enableAttachments](https://ej2.syncf
 {% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/enable-attachment/ts/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -37,7 +37,7 @@ You can enable the attachment by using the [enableAttachments](https://ej2.syncf
 {% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/enable-attachment/js/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/enable-attachment/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -59,7 +59,7 @@ Set the [saveUrl](../api/ai-assistview/attachmentSettings#saveurl) and [removeUr
 {% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/save-remove-url/ts/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -72,7 +72,7 @@ Set the [saveUrl](../api/ai-assistview/attachmentSettings#saveurl) and [removeUr
 {% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/save-remove-url/js/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/save-remove-url/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -90,7 +90,7 @@ Use the [allowedFileTypes](../api/ai-assistview/attachmentSettings#allowedfilety
 {% include code-snippet/ai-assistview/file-attachments/file-type/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-type/ts/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-type/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -103,7 +103,7 @@ Use the [allowedFileTypes](../api/ai-assistview/attachmentSettings#allowedfilety
 {% include code-snippet/ai-assistview/file-attachments/file-type/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-type/js/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-type/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -121,7 +121,7 @@ Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize)
 {% include code-snippet/ai-assistview/file-attachments/file-size/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-size/ts/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-size/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -134,7 +134,7 @@ Configure the [maxFileSize](../api/ai-assistview/attachmentSettings#maxfilesize)
 {% include code-snippet/ai-assistview/file-attachments/file-size/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/file-size/js/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/file-size/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -152,7 +152,7 @@ Restrict how many files can be attached at once using [maximumCount](../api/ai-a
 {% include code-snippet/ai-assistview/file-attachments/maximum-count/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/maximum-count/ts/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/maximum-count/index.html %}
 {% endhighlight %}
 {% endtabs %}
         
@@ -165,7 +165,7 @@ Restrict how many files can be attached at once using [maximumCount](../api/ai-a
 {% include code-snippet/ai-assistview/file-attachments/maximum-count/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-attachments/maximum-count/js/index.html %}
+{% include code-snippet/ai-assistview/file-attachments/maximum-count/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

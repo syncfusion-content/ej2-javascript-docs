@@ -26,7 +26,7 @@ The following example sends a generated Markdown file and a CSV file with a resp
 {% include code-snippet/ai-assistview/file-preview/file-card/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-preview/file-card/ts/index.html %}
+{% include code-snippet/ai-assistview/file-preview/file-card/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ The following example sends a generated Markdown file and a CSV file with a resp
 {% include code-snippet/ai-assistview/file-preview/file-card/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/file-preview/file-card/js/index.html %}
+{% include code-snippet/ai-assistview/file-preview/file-card/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

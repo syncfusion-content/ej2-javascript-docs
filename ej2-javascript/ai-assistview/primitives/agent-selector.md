@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Agent Selector in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Agent Selector primitive: agents, tools, mode, display, properties, events and methods for choosing an agent in ##Platform_Name## applications.
+description: "Reference for the Agent Selector primitive: agents, tools, mode, display, properties, events and methods for choosing an agent in ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

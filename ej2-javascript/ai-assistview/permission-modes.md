@@ -36,7 +36,7 @@ The following example turns on the permission button.
 {% include code-snippet/ai-assistview/permission-modes/permission-mode/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/permission-modes/permission-mode/ts/index.html %}
+{% include code-snippet/ai-assistview/permission-modes/permission-mode/index.html %}
 {% endhighlight %}
 {% highlight css tabtitle="index.css" %}
 {% include code-snippet/ai-assistview/permission-modes/permission-mode/index.css %}
@@ -52,7 +52,7 @@ The following example turns on the permission button.
 {% include code-snippet/ai-assistview/permission-modes/permission-mode/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/permission-modes/permission-mode/js/index.html %}
+{% include code-snippet/ai-assistview/permission-modes/permission-mode/index.html %}
 {% endhighlight %}
 {% highlight css tabtitle="index.css" %}
 {% include code-snippet/ai-assistview/permission-modes/permission-mode/index.css %}

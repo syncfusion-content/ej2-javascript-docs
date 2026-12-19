@@ -33,7 +33,11 @@ Design custom forms visually and export their schema in seconds with our interac
 
 ## Form Schema Definitions
 
-A schema is a JSON object with the following root keys:
+{% if page.publishingplatform == "typescript" %}
+A [schema](https://ej2.syncfusion.com/documentation/api/form-renderer/schema) is a JSON object with the following root keys:
+{% elsif page.publishingplatform == "javascript" %}
+A [schema](https://ej2.syncfusion.com/javascript/documentation/api/form-renderer/schema) is a JSON object with the following root keys:
+{% endif %}
 
 | Member | Type | Purpose |
 | --- | --- | --- |
@@ -87,7 +91,12 @@ A flat dictionary where each key represents a property and its corresponding val
 
 ### Layout Definitions
 
-The `layout` property in the form schema defines the layout nodes within which the widgets are placed. The example below uses the same `firstName` and `country` fields defined above, both placed within a single panel:
+{% if page.publishingplatform == "typescript" %}
+The [layout](https://ej2.syncfusion.com/documentation/api/form-renderer/schema#layout) property in the form schema defines the layout nodes within which the widgets are placed. The example below uses the same `firstName` and `country` fields defined above, both placed within a single panel:
+{% elsif page.publishingplatform == "javascript" %}
+The [layout](https://ej2.syncfusion.com/javascript/documentation/api/form-renderer/schema#layout) property in the form schema defines the layout nodes within which the widgets are placed. The example below uses the same `firstName` and `country` fields defined above, both placed within a single panel:
+{% endif %}
+
 
 ```json
 {
@@ -151,6 +160,7 @@ Every entry in `properties` must declare a `widget` from the following table. Th
 | `staticHtml` | `string` | Renders an arbitrary HTML snippet from `defaultValue`. Does not produce a submission value. |
 | `richTextEditor` | `string` | Rich text editor. |
 | `dataGrid` | `grid` | Editable grid. Column definitions live under the field's `columns` array. |
+| `matrix` | `matrix` | A table-like field that combines rows and columns of choices. The `matrixRows` array defines the questions and `matrixOptions` defines the answer columns. |
 
 ### Layout containers
 
@@ -162,6 +172,14 @@ Layout containers are **not** placed inside `properties`; they are placed inside
 | `table` | A grid of rows and columns. Each cell can contains own list of fields. |
 | `tabs` | A tab strip. Each tab holds its own list of fields. |
 | `card` | A boxed content area with title and subtitle. |
+| `dynamicPanel` | A repeatable group of fields. The `children` array defines the field template that is duplicated for each panel instance. |
+| `page` | A page node that contains fields and layout components for a wizard-style form. |
+
+## How to create a form in wizard mode
+
+A wizard form is a page-based form that guides users through multiple steps. Set `settings.formType` to `wizard` and place page nodes in the schema's `layout` array.
+
+For a complete example that includes page titles, navigation buttons, progress bar, thank-you page, and restart behavior, see [How to create a form in wizard mode](./how-to/create-wizard-form).
 
 ## Validations
 

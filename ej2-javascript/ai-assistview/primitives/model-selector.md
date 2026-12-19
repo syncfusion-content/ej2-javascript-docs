@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Model Selector in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Model Selector primitive: models, providers, profiles, properties, events and methods for choosing a model in ##Platform_Name## applications.
+description: "Reference for the Model Selector primitive: models, providers, profiles, properties, events and methods for choosing a model in ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

@@ -26,7 +26,7 @@ This example returns an inline formula and a display equation, written in LaTeX,
 {% include code-snippet/ai-assistview/math-equations/latex-math/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/math-equations/latex-math/ts/index.html %}
+{% include code-snippet/ai-assistview/math-equations/latex-math/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ This example returns an inline formula and a display equation, written in LaTeX,
 {% include code-snippet/ai-assistview/math-equations/latex-math/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/math-equations/latex-math/js/index.html %}
+{% include code-snippet/ai-assistview/math-equations/latex-math/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

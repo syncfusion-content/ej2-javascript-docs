@@ -38,7 +38,7 @@ This example passes two sources with a response, and the `[1]` and `[2]` referen
 {% include code-snippet/ai-assistview/citations/show-citations/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/citations/show-citations/ts/index.html %}
+{% include code-snippet/ai-assistview/citations/show-citations/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -51,7 +51,7 @@ This example passes two sources with a response, and the `[1]` and `[2]` referen
 {% include code-snippet/ai-assistview/citations/show-citations/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/citations/show-citations/js/index.html %}
+{% include code-snippet/ai-assistview/citations/show-citations/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

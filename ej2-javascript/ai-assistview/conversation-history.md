@@ -24,7 +24,7 @@ The [showConversationHistory](https://ej2.syncfusion.com/javascript/documentatio
 {% include code-snippet/ai-assistview/conversation-history/conversation-history/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/conversation-history/conversation-history/ts/index.html %}
+{% include code-snippet/ai-assistview/conversation-history/conversation-history/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ The [showConversationHistory](https://ej2.syncfusion.com/javascript/documentatio
 {% include code-snippet/ai-assistview/conversation-history/conversation-history/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/conversation-history/conversation-history/js/index.html %}
+{% include code-snippet/ai-assistview/conversation-history/conversation-history/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -100,7 +100,7 @@ Users open a conversation in a new pane by dragging it from the conversation his
 {% include code-snippet/ai-assistview/conversation-history/split-view/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/conversation-history/split-view/ts/index.html %}
+{% include code-snippet/ai-assistview/conversation-history/split-view/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -113,7 +113,7 @@ Users open a conversation in a new pane by dragging it from the conversation his
 {% include code-snippet/ai-assistview/conversation-history/split-view/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/conversation-history/split-view/js/index.html %}
+{% include code-snippet/ai-assistview/conversation-history/split-view/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

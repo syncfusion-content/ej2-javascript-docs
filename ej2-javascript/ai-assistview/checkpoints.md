@@ -26,7 +26,7 @@ This example records a checkpoint before the README is edited, so the user can c
 {% include code-snippet/ai-assistview/checkpoints/restore-edit/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/checkpoints/restore-edit/ts/index.html %}
+{% include code-snippet/ai-assistview/checkpoints/restore-edit/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ This example records a checkpoint before the README is edited, so the user can c
 {% include code-snippet/ai-assistview/checkpoints/restore-edit/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/checkpoints/restore-edit/js/index.html %}
+{% include code-snippet/ai-assistview/checkpoints/restore-edit/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

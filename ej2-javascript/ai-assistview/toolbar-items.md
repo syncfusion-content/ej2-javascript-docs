@@ -685,7 +685,7 @@ Set the `enableFeedback` property of the response toolbar to show like and disli
 {% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/toolbar-items/response-feedback/ts/index.html %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -698,7 +698,7 @@ Set the `enableFeedback` property of the response toolbar to show like and disli
 {% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/toolbar-items/response-feedback/js/index.html %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

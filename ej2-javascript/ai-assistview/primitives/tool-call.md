@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Tool Call in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Tool Call primitive: tool name, status, input and output, approval, progress, retry and cancel for an agent's tool call in ##Platform_Name##.
+description: "Reference for the Tool Call primitive: tool name, status, input and output, approval, progress, retry and cancel for an agent's tool call in ##Platform_Name##."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

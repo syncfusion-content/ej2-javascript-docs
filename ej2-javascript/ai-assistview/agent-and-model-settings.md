@@ -37,7 +37,7 @@ The [selectedModel](https://ej2.syncfusion.com/javascript/documentation/api/ai-a
 {% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/ts/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -50,7 +50,7 @@ The [selectedModel](https://ej2.syncfusion.com/javascript/documentation/api/ai-a
 {% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/js/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/model-picker/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -76,7 +76,7 @@ Set the [enable](https://ej2.syncfusion.com/javascript/documentation/api/ai-assi
 {% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/ts/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -89,7 +89,7 @@ Set the [enable](https://ej2.syncfusion.com/javascript/documentation/api/ai-assi
 {% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/js/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/agent-modes/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -152,7 +152,7 @@ The [contextWindowSettings](https://ej2.syncfusion.com/javascript/documentation/
 {% include code-snippet/ai-assistview/agent-and-model-settings/context-window/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/context-window/ts/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/context-window/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -165,7 +165,7 @@ The [contextWindowSettings](https://ej2.syncfusion.com/javascript/documentation/
 {% include code-snippet/ai-assistview/agent-and-model-settings/context-window/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/agent-and-model-settings/context-window/js/index.html %}
+{% include code-snippet/ai-assistview/agent-and-model-settings/context-window/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

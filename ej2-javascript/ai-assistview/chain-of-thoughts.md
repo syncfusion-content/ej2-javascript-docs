@@ -24,7 +24,7 @@ The [showReasoning](../api/ai-assistview#showreasoning) property specifies wheth
 {% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/ts/index.html %}
+{% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ The [showReasoning](../api/ai-assistview#showreasoning) property specifies wheth
 {% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/js/index.html %}
+{% include code-snippet/ai-assistview/chain-of-thoughts/reasoning/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

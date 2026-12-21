@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Voice Mode in ##Platform_Name## AI AssistView | Syncfusion®
-description: Start a live voice conversation in the Syncfusion® ##Platform_Name## AI AssistView with voiceSettings, the startVoiceMode and stopVoiceMode methods and voiceModeChange.
+description: "Start a live voice conversation in the Syncfusion® ##Platform_Name## AI AssistView with voiceSettings, startVoiceMode, stopVoiceMode and voiceModeChange."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##
@@ -24,7 +24,7 @@ The [voiceSettings](../api/ai-assistview#voicesettings) property configures voic
 {% include code-snippet/ai-assistview/voice-mode/voice-mode/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/voice-mode/voice-mode/ts/index.html %}
+{% include code-snippet/ai-assistview/voice-mode/voice-mode/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ The [voiceSettings](../api/ai-assistview#voicesettings) property configures voic
 {% include code-snippet/ai-assistview/voice-mode/voice-mode/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/voice-mode/voice-mode/js/index.html %}
+{% include code-snippet/ai-assistview/voice-mode/voice-mode/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

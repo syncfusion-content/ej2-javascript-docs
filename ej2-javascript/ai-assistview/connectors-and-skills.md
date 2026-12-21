@@ -24,7 +24,7 @@ The [connectors](https://ej2.syncfusion.com/javascript/documentation/api/ai-assi
 {% include code-snippet/ai-assistview/connectors-and-skills/connectors/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/connectors-and-skills/connectors/ts/index.html %}
+{% include code-snippet/ai-assistview/connectors-and-skills/connectors/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ The [connectors](https://ej2.syncfusion.com/javascript/documentation/api/ai-assi
 {% include code-snippet/ai-assistview/connectors-and-skills/connectors/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/connectors-and-skills/connectors/js/index.html %}
+{% include code-snippet/ai-assistview/connectors-and-skills/connectors/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -59,7 +59,7 @@ Typing `@` in the prompt input opens the list of connectors, and typing `/` open
 {% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/ts/index.html %}
+{% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -72,7 +72,7 @@ Typing `@` in the prompt input opens the list of connectors, and typing `/` open
 {% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/js/index.html %}
+{% include code-snippet/ai-assistview/connectors-and-skills/skills-and-mentions/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

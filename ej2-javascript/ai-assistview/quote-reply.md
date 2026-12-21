@@ -26,7 +26,7 @@ This example answers a question about quote reply, which the user can then quote
 {% include code-snippet/ai-assistview/quote-reply/quote-in-reply/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/quote-reply/quote-in-reply/ts/index.html %}
+{% include code-snippet/ai-assistview/quote-reply/quote-in-reply/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ This example answers a question about quote reply, which the user can then quote
 {% include code-snippet/ai-assistview/quote-reply/quote-in-reply/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/quote-reply/quote-in-reply/js/index.html %}
+{% include code-snippet/ai-assistview/quote-reply/quote-in-reply/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

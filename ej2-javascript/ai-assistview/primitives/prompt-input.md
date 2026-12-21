@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Prompt Input in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Prompt Input primitive: attachments, context items, toolbar items, dictation and sending for ##Platform_Name## applications.
+description: "Reference for the Prompt Input primitive: attachments, context items, toolbar items, dictation and sending for ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

@@ -50,7 +50,7 @@ This example returns a flowchart in a `mermaid` code block, which renders as a d
 {% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/ts/index.html %}
+{% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -63,7 +63,7 @@ This example returns a flowchart in a `mermaid` code block, which renders as a d
 {% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/js/index.html %}
+{% include code-snippet/ai-assistview/mermaid-diagrams/flowchart/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

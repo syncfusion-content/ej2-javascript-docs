@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Conversation Manager in ##Platform_Name## AI AssistView | Syncfusion®
-description: Reference for the Conversation Manager primitive: conversations, sections, search, branches, import and export in ##Platform_Name## applications.
+description: "Reference for the Conversation Manager primitive: conversations, sections, search, branches, import and export in ##Platform_Name## applications."
 platform: ej2-javascript
 control: AI AssistView
 publishingplatform: ##Platform_Name##

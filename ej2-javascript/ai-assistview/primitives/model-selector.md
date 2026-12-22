@@ -24,7 +24,7 @@ Use the Model Selector when you need a model picker outside the AI AssistView pr
 {% include code-snippet/ai-assistview/primitives/model-selector/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/model-selector/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/model-selector/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ Use the Model Selector when you need a model picker outside the AI AssistView pr
 {% include code-snippet/ai-assistview/primitives/model-selector/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/model-selector/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/model-selector/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

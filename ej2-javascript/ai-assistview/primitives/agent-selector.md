@@ -42,7 +42,7 @@ The following example lists three agents. The `change` event reports the newly s
 {% include code-snippet/ai-assistview/primitives/agent-selector/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-selector/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-selector/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -55,7 +55,7 @@ The following example lists three agents. The `change` event reports the newly s
 {% include code-snippet/ai-assistview/primitives/agent-selector/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-selector/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-selector/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

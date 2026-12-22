@@ -44,7 +44,7 @@ The `spans` array holds a parent span for each child through `parentId`. The fol
 {% include code-snippet/ai-assistview/primitives/agent-trace/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-trace/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-trace/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -57,7 +57,7 @@ The `spans` array holds a parent span for each child through `parentId`. The fol
 {% include code-snippet/ai-assistview/primitives/agent-trace/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-trace/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-trace/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

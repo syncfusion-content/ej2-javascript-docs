@@ -49,7 +49,7 @@ The application owns the status and the steps. The pause, resume, stop and retry
 {% include code-snippet/ai-assistview/primitives/agent-activity/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-activity/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-activity/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -62,7 +62,7 @@ The application owns the status and the steps. The pause, resume, stop and retry
 {% include code-snippet/ai-assistview/primitives/agent-activity/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/agent-activity/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/agent-activity/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

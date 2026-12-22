@@ -36,7 +36,7 @@ The Citation Viewer attaches to an element that contains an answer. The static `
 {% include code-snippet/ai-assistview/primitives/citation-viewer/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/citation-viewer/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/citation-viewer/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -49,7 +49,7 @@ The Citation Viewer attaches to an element that contains an answer. The static `
 {% include code-snippet/ai-assistview/primitives/citation-viewer/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/citation-viewer/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/citation-viewer/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

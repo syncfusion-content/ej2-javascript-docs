@@ -40,7 +40,7 @@ The following example asks the user to approve an email. The `decision` event re
 {% include code-snippet/ai-assistview/primitives/approval-card/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/approval-card/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/approval-card/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -53,7 +53,7 @@ The following example asks the user to approve an email. The `decision` event re
 {% include code-snippet/ai-assistview/primitives/approval-card/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/approval-card/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/approval-card/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

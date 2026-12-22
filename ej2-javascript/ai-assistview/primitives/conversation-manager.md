@@ -24,7 +24,7 @@ Use the Conversation Manager when you build your own conversation list or sideba
 {% include code-snippet/ai-assistview/primitives/conversation-manager/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/conversation-manager/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/conversation-manager/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -37,7 +37,7 @@ Use the Conversation Manager when you build your own conversation list or sideba
 {% include code-snippet/ai-assistview/primitives/conversation-manager/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/conversation-manager/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/conversation-manager/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

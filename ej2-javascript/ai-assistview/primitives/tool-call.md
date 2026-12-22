@@ -26,7 +26,7 @@ The example below shows a tool call that waits for approval. When the user accep
 {% include code-snippet/ai-assistview/primitives/tool-call/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/tool-call/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/tool-call/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ The example below shows a tool call that waits for approval. When the user accep
 {% include code-snippet/ai-assistview/primitives/tool-call/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/tool-call/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/tool-call/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

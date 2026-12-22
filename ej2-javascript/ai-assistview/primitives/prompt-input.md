@@ -26,7 +26,7 @@ The example below uses the Prompt Input as a composer. Type a message and press 
 {% include code-snippet/ai-assistview/primitives/prompt-input/basic/index.ts %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/prompt-input/basic/ts/index.html %}
+{% include code-snippet/ai-assistview/primitives/prompt-input/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 
@@ -39,7 +39,7 @@ The example below uses the Prompt Input as a composer. Type a message and press 
 {% include code-snippet/ai-assistview/primitives/prompt-input/basic/index.js %}
 {% endhighlight %}
 {% highlight html tabtitle="index.html" %}
-{% include code-snippet/ai-assistview/primitives/prompt-input/basic/js/index.html %}
+{% include code-snippet/ai-assistview/primitives/prompt-input/basic/index.html %}
 {% endhighlight %}
 {% endtabs %}
 

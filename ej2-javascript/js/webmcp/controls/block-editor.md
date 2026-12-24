@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® JavaScr
 
 Once connected, a user can ask the AI assistant to read the blocks or HTML, select content, add, insert, update or replace blocks, and print the content.
 
-## Step 1: Register the Block Editor
+## Register the Block Editor
 
 Add the Block Editor to the page. Then load its tools with `ej.webmcp.BlockEditorWebMcp` and connect it with `ej.webmcp.WebMcp.register`.
 

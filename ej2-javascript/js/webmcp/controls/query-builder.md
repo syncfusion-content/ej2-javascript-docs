@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® JavaScr
 
 Once connected, a user can ask the AI assistant to read fields and rules, get the query as SQL, validate rules, or set rules directly or from SQL or MongoDB queries.
 
-## Step 1: Register the Query Builder
+## Register the Query Builder
 
 Add the Query Builder to the page. Then load its tools with `ej.webmcp.QueryBuilderWebMcp` and connect it with `ej.webmcp.WebMcp.register`.
 

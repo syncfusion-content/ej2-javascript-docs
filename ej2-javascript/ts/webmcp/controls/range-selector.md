@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® TypeScr
 
 Once connected, a user can ask the AI assistant to read settings and the selected data, set or reset the range, select a period, update the series, replace the data, or export and print the control.
 
-## Step 1: Register the Range Selector
+## Register the Range Selector
 
 Add the Range Selector to the page. Then load its tools with `RangeNavigatorWebMcp` and connect it with `WebMcp.register`.
 

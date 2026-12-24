@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® JavaScr
 
 Once connected, a user can ask the AI assistant to read settings and series data, set or reset the range, select a period, change the series type, update the latest point, or replace the data.
 
-## Step 1: Register the Stock Chart
+## Register the Stock Chart
 
 Add the Stock Chart to the page. Then load its tools with `ej.webmcp.StockChartWebMcp` and connect it with `ej.webmcp.WebMcp.register`.
 

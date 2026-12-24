@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® JavaScr
 
 Once connected, a user can ask the AI assistant to change the view, move between dates, or create, update and delete events.
 
-## Step 1: Register the Scheduler
+## Register the Scheduler
 
 Add the Scheduler to the page. Then load its tools with `ej.webmcp.ScheduleWebMcp` and connect it with `ej.webmcp.WebMcp.register`.
 

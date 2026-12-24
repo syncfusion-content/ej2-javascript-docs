@@ -1,4 +1,4 @@
-import { Grid, Sort, Filter, Page } from '@syncfusion/ej2-grids';
+import { Grid, Sort, Filter } from '@syncfusion/ej2-grids';
 import { WebMcp, GridWebMcp } from '@syncfusion/ej2-webmcp';
 
 const orders: object[] = [
@@ -8,12 +8,11 @@ const orders: object[] = [
     { OrderID: 10251, CustomerName: 'Mary Saveley', ShipCity: 'London', Freight: 41.34, Email: 'mary@example.com' }
 ];
 
-Grid.Inject(Sort, Filter, Page);
+Grid.Inject(Sort, Filter);
 const grid: Grid = new Grid({
     dataSource: orders,
     allowSorting: true,
     allowFiltering: true,
-    allowPaging: true,
     columns: [
         { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
         { field: 'CustomerName', headerText: 'Customer', width: 150 },

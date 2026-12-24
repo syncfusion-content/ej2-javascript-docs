@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® JavaScr
 
 Once connected, a user can ask the AI assistant to list tabs and groups, select, show, hide and enable tabs, or add and remove groups and items.
 
-## Step 1: Register the Ribbon
+## Register the Ribbon
 
 Add the Ribbon to the page. Then load its tools with `ej.webmcp.RibbonWebMcp` and connect it with `ej.webmcp.WebMcp.register`.
 

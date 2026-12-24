@@ -15,7 +15,7 @@ WebMCP enables an AI assistant in the browser work with the Syncfusion® TypeScr
 
 Once connected, a user can ask the AI assistant to read the selected text, bookmarks and page count, find and select text, insert and replace text, add bookmarks, or save and print the document.
 
-## Step 1: Register the DOCX Editor
+## Register the DOCX Editor
 
 Add the DOCX Editor to the page. Then load its tools with `DocumentEditorWebMcp` and connect it with `WebMcp.register`.
 

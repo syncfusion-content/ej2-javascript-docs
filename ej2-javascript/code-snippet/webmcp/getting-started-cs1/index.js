@@ -5,12 +5,11 @@ var orders = [
     { OrderID: 10251, CustomerName: 'Mary Saveley', ShipCity: 'London', Freight: 41.34, Email: 'mary@example.com' }
 ];
 
-ej.grids.Grid.Inject(ej.grids.Sort, ej.grids.Filter, ej.grids.Page);
+ej.grids.Grid.Inject(ej.grids.Sort, ej.grids.Filter);
 var grid = new ej.grids.Grid({
     dataSource: orders,
     allowSorting: true,
     allowFiltering: true,
-    allowPaging: true,
     columns: [
         { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
         { field: 'CustomerName', headerText: 'Customer', width: 150 },

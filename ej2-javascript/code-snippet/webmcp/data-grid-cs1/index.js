@@ -5,17 +5,18 @@ var orders = [
     { OrderID: 10251, CustomerName: 'Mary Saveley', ShipCity: 'London', Freight: 41.34, Email: 'mary@example.com' }
 ];
 
-ej.grids.Grid.Inject(ej.grids.Sort, ej.grids.Filter, ej.grids.Page);
+ej.grids.Grid.Inject(ej.grids.Sort, ej.grids.Filter, ej.grids.Edit, ej.grids.Toolbar);
 var grid = new ej.grids.Grid({
     dataSource: orders,
     allowSorting: true,
     allowFiltering: true,
-    allowPaging: true,
+    editSettings: { allowEditing: true, allowAdding: true, allowDeleting: true },
+    toolbar: ['Add', 'Edit', 'Delete', 'Update', 'Cancel'],
     columns: [
         { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
         { field: 'CustomerName', headerText: 'Customer', width: 150 },
         { field: 'ShipCity', headerText: 'Ship City', width: 130 },
-        { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
+        { field: 'Freight', headerText: 'Freight', format: 'C2', editType: 'numericedit', width: 100 }
     ]
 });
 grid.appendTo('#Grid');
@@ -23,7 +24,7 @@ grid.appendTo('#Grid');
 ej.webmcp.WebMcp.Inject(ej.webmcp.GridWebMcp);
 ej.webmcp.WebMcp.register(grid, {
     name: 'orders',
-    context: function () { return { userId: 'u-101', roles: ['Reader'] }; },
+    context: function () { return { userId: 'u-101', roles: ['Editor'] }; },
     rolePermissions: {
         Reader: ['grid.columns.read', 'grid.data.read', 'grid.rows.read', 'grid.selection.update', 'grid.view.update'],
         Editor: ['grid.columns.read', 'grid.data.read', 'grid.rows.create', 'grid.rows.delete', 'grid.rows.export', 'grid.rows.read', 'grid.rows.update', 'grid.selection.update', 'grid.view.update']

@@ -9,16 +9,46 @@ System.config({
             experimentalDecorators: true
         }
     },
+    paths: {
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
+    },
     map: {
         main: "index.ts",
         typescript: "https://unpkg.com/typescript@2.2.2/lib/typescript.js",
-        // The WebMCP script works with the controls of ej2.min.js, so both packages come from the page globals.
-        "@syncfusion/ej2-schedule": "ej2-schedule-global.js",
-        "@syncfusion/ej2-webmcp": "ej2-webmcp-global.js"
+        "SyncfusionBase": "syncfusion:ej2-base/dist/ej2-base.min.js",
+        "SyncfusionButtons": "syncfusion:ej2-buttons/dist/ej2-buttons.min.js",
+        "SyncfusionCalendars": "syncfusion:ej2-calendars/dist/ej2-calendars.min.js",
+        "SyncfusionCompression": "syncfusion:ej2-compression/dist/ej2-compression.min.js",
+        "SyncfusionData": "syncfusion:ej2-data/dist/ej2-data.min.js",
+        "SyncfusionDropdowns": "syncfusion:ej2-dropdowns/dist/ej2-dropdowns.min.js",
+        "SyncfusionExcelExport": "syncfusion:ej2-excel-export/dist/ej2-excel-export.min.js",
+        "SyncfusionFileUtils": "syncfusion:ej2-file-utils/dist/ej2-file-utils.min.js",
+        "SyncfusionInputs": "syncfusion:ej2-inputs/dist/ej2-inputs.min.js",
+        "SyncfusionLists": "syncfusion:ej2-lists/dist/ej2-lists.min.js",
+        "SyncfusionNavigations": "syncfusion:ej2-navigations/dist/ej2-navigations.min.js",
+        "SyncfusionNotifications": "syncfusion:ej2-notifications/dist/ej2-notifications.min.js",
+        "SyncfusionPopups": "syncfusion:ej2-popups/dist/ej2-popups.min.js",
+        "SyncfusionSplitbuttons": "syncfusion:ej2-splitbuttons/dist/ej2-splitbuttons.min.js",
+        "@syncfusion/ej2-schedule": "syncfusion:ej2-schedule/dist/ej2-schedule.min.js",
+        "@syncfusion/ej2-webmcp": "syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js"
+    },
+    meta: {
+        "https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2.min.js": {
+            format: "global"
+        },
+        "https://cdn.syncfusion.com/ej2/36.1.28/ej2-webmcp/dist/global/ej2-webmcp.min.js": {
+            format: "global",
+            exports: "ej.webmcp",
+            deps: ["syncfusion:dist/ej2.min.js"]
+        }
     }
 });
 
-System.import('index.ts').catch(console.error.bind(console)).then(function () {
+System.import('syncfusion:dist/ej2.min.js').then(function () {
+    return System.import('syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js');
+}).then(function () {
+    return System.import('index.ts');
+}).catch(console.error.bind(console)).then(function () {
     document.getElementById('loader').style.display = "none";
     document.getElementById('container').style.visibility = "visible";
 });

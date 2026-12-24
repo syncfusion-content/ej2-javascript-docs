@@ -9,16 +9,33 @@ System.config({
             experimentalDecorators: true
         }
     },
+    paths: {
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
+    },
     map: {
         main: "index.ts",
         typescript: "https://unpkg.com/typescript@2.2.2/lib/typescript.js",
-        // The WebMCP script works with the controls of ej2.min.js, so both packages come from the page globals.
-        "@syncfusion/ej2-form-builder": "ej2-form-builder-global.js",
-        "@syncfusion/ej2-webmcp": "ej2-webmcp-global.js"
+        "@syncfusion/ej2-form-builder": "syncfusion:dist/ej2.min.js",
+        "@syncfusion/ej2-webmcp": "syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js"
+    },
+    meta: {
+        "https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2.min.js": {
+            format: "global",
+            exports: "ej.formbuilder"
+        },
+        "https://cdn.syncfusion.com/ej2/36.1.28/ej2-webmcp/dist/global/ej2-webmcp.min.js": {
+            format: "global",
+            exports: "ej.webmcp",
+            deps: ["syncfusion:dist/ej2.min.js"]
+        }
     }
 });
 
-System.import('index.ts').catch(console.error.bind(console)).then(function () {
+System.import('syncfusion:dist/ej2.min.js').then(function () {
+    return System.import('syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js');
+}).then(function () {
+    return System.import('index.ts');
+}).catch(console.error.bind(console)).then(function () {
     document.getElementById('loader').style.display = "none";
     document.getElementById('container').style.visibility = "visible";
 });

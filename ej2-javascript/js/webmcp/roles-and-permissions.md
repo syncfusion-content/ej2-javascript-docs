@@ -58,7 +58,7 @@ Each permission is named `<control>.<area>.<action>`. The Data Grid permissions 
 | `grid.rows.delete` | Delete records. |
 | `grid.rows.export` | Export, copy and print. |
 
-Every control page lists its own permissions. See [All controls](./controls).
+Every control page lists its own permissions. See [All controls](./all-controls).
 
 ## Step 2: Block a permission for everyone
 

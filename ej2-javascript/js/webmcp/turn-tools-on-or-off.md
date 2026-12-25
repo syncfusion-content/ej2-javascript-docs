@@ -115,4 +115,4 @@ handle.dispose();
 ## See also
 
 * [Roles and permissions](./roles-and-permissions)
-* [All controls](./all-controls)
+* [Supported controls](./all-controls)

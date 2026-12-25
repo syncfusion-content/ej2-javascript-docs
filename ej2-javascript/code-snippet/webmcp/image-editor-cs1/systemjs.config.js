@@ -1,0 +1,41 @@
+System.config({
+    transpiler: "typescript",
+    typescriptOptions: {
+        compilerOptions: {
+            target: "umd",
+            module: "commonjs",
+            moduleResolution: "node",
+            emitDecoratorMetadata: true,
+            experimentalDecorators: true
+        }
+    },
+    paths: {
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
+    },
+    map: {
+        main: "index.ts",
+        typescript: "https://unpkg.com/typescript@2.2.2/lib/typescript.js",
+        "@syncfusion/ej2-image-editor": "syncfusion:dist/ej2.min.js",
+        "@syncfusion/ej2-webmcp": "syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js"
+    },
+    meta: {
+        "https://cdn.syncfusion.com/ej2/36.1.28/dist/ej2.min.js": {
+            format: "global",
+            exports: "ej.imageeditor"
+        },
+        "https://cdn.syncfusion.com/ej2/36.1.28/ej2-webmcp/dist/global/ej2-webmcp.min.js": {
+            format: "global",
+            exports: "ej.webmcp",
+            deps: ["syncfusion:dist/ej2.min.js"]
+        }
+    }
+});
+
+System.import('syncfusion:dist/ej2.min.js').then(function () {
+    return System.import('syncfusion:ej2-webmcp/dist/global/ej2-webmcp.min.js');
+}).then(function () {
+    return System.import('index.ts');
+}).catch(console.error.bind(console)).then(function () {
+    document.getElementById('loader').style.display = "none";
+    document.getElementById('container').style.visibility = "visible";
+});

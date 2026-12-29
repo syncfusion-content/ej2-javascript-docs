@@ -14,6 +14,16 @@ This document provides information about the changes and new features included i
 
 ## MCP Server
 
+**December 29, 2026**
+
+**Features**
+
+- Introduced remote HTTPS support for the Syncfusion TypeScript MCP Server through a Streamable HTTP endpoint.
+- Added browser-based OAuth sign-in for supported MCP clients through Google, Microsoft, and Syncfusion Identity.
+- Added API-key access for CI and headless agents.
+- Added upgrade tools and the guided upgrade prompt for package migration planning, including `get_upgrade_versions`, `get_upgrade_guide`, and `upgrade_syncfusion`.
+- Added license management tools for signed-in users, including `get_license_key` and `start_trial`.
+
 **(v2.0.1) - September 24, 2026**
 
 **Features**
@@ -41,9 +51,7 @@ This document provides information about the changes and new features included i
 **Features**
 
 - Introduced **Agentic UI Builder** — a composite MCP tool that analyzes your UI requirements and coordinates specialized tools (Control and Styling) to generate complete TypeScript applications using natural language prompts, significantly boosting your productivity and accelerating development workflow.
-- Agentic UI Builder sub-tools:
-  - **Control Tool** (#sf_typescript_control) — Provides full metadata, APIs, props, events, and configuration for 145+ Syncfusion TypeScript controls.
-  - **Styling Tool** (#sf_typescript_style) — Applies theme configurations (Tailwind3 CSS, Bootstrap 5.3, Material 3, Fluent 2), dark mode, color customization, and icon integration.
+- Agentic UI Builder sub-tools include **Control Tool** (#sf_typescript_control), which provides full metadata, APIs, props, events, and configuration for 145+ Syncfusion TypeScript controls, and **Styling Tool** (#sf_typescript_style), which applies theme configurations (Tailwind3 CSS, Bootstrap 5.3, Material 3, Fluent 2), dark mode, color customization, and icon integration.
 - Unlimited, unrestricted access with strict privacy (no project file access, no prompt storage or training).
 
 **Breaking Changes**
